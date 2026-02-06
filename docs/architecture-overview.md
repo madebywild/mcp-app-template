@@ -1,0 +1,33 @@
+# Architecture Overview
+
+This template combines ChatGPT App UI and MCP server behavior in one TypeScript codebase, with Skybridge handling most framework plumbing.
+
+## Core architectural pieces
+
+- Server runtime: Express app that exposes MCP over HTTP and hosts dev/prod assets.
+- MCP abstraction: Skybridge `McpServer` registration model for widgets/tools and typed output contracts.
+- Widget frontend: React widget entrypoints mounted with `skybridge/web`.
+- Shared typing bridge: frontend helpers generated from server `AppType` definitions.
+- Isolated UI development: Storybook for fast component iteration without chat loop friction.
+
+## End-to-end flow
+
+1. A tool/widget is registered in `server/src/server.ts` with Skybridge `registerWidget`.
+2. Express in `server/src/index.ts` mounts `mcp(server)` middleware from `server/src/middleware.ts`.
+3. Client MCP requests hit `/mcp`, and are handled through streamable HTTP transport.
+4. Tool result `structuredContent` is returned from server handler.
+5. Widget entrypoint in `web/src/widgets/starter.tsx` reads typed output via `useToolInfo`.
+6. React UI components in `web/src/widgets/*` render the final interface.
+
+## Why Skybridge matters here
+
+- Reduces boilerplate around MCP setup and widget mounting.
+- Keeps server and widget contracts typed with minimal manual glue code.
+- Provides devtool/debug support during non-production runs.
+
+## Where to go next
+
+- Server details: `docs/server-and-mcp-runtime.md`
+- UI and widget details: `docs/widget-and-ui-architecture.md`
+- Storybook workflow: `docs/storybook-development-workflow.md`
+- Apps SDK UI component inventory: `docs/apps-sdk-ui-components.md`
