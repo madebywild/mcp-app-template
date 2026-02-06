@@ -9,6 +9,9 @@ A domain-agnostic template for building ChatGPT Apps and MCP Apps with:
 
 Skybridge provides the abstraction layer so app code can focus on widget components and tool behavior instead of low-level MCP plumbing.
 
+Skybridge supports both MCP Apps and ChatGPT Apps. Background on MCP Apps:
+[MCP Apps: The next chapter for MCP](https://blog.modelcontextprotocol.io/posts/2025-11-21-mcp-apps/).
+
 ## Why this template
 
 - Build once for both ChatGPT App and MCP App use cases.

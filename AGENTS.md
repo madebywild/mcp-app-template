@@ -95,6 +95,12 @@ Documentation is encouraged for most tasks. Only unit test additions or minor bu
 - Prefer describing architecture changes in docs, not only inline comments.
 - No automated tests or CI workflows are defined; validate with `pnpm check`, `pnpm build`, and manual runs.
 
+## Commit Messages
+
+- Use Conventional Commits for all commit messages.
+- Format: `<type>(optional-scope): short summary`
+- Examples: `docs(readme): add MCP Apps reference`, `chore(hooks): add lefthook pre-commit typecheck`.
+
 ## How to validate changes quickly
 
 1. `pnpm install`

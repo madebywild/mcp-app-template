@@ -2,6 +2,9 @@
 
 This template combines ChatGPT App UI and MCP server behavior in one TypeScript codebase, with Skybridge handling most framework plumbing.
 
+Skybridge in this template is used for both ChatGPT Apps and MCP Apps.
+Reference: [MCP Apps: The next chapter for MCP](https://blog.modelcontextprotocol.io/posts/2025-11-21-mcp-apps/).
+
 ## Core architectural pieces
 
 - Server runtime: Express app that exposes MCP over HTTP and hosts dev/prod assets.
