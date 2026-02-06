@@ -66,6 +66,7 @@ Documentation is encouraged for most tasks. Only unit test additions or minor bu
 
 - **Bootstrap**: `pnpm install`
 - **Dev server**: `pnpm dev` (http://localhost:3000, MCP at `/mcp`)
+- **Install hooks**: `pnpm prepare` (installs `lefthook` git hooks)
 - **Build**: `pnpm build`
 - **Start**: `pnpm start` (or `pnpm start.local`)
 - **Type check**: `pnpm check`
@@ -89,6 +90,7 @@ Documentation is encouraged for most tasks. Only unit test additions or minor bu
 ## Behavioral notes / pitfalls
 
 - Use pnpm (not npm) to avoid lockfile drift.
+- Run `pnpm prepare` after dependency install so pre-commit checks are active.
 - Keep widget entrypoint filenames aligned to server registrations.
 - Prefer describing architecture changes in docs, not only inline comments.
 - No automated tests or CI workflows are defined; validate with `pnpm check`, `pnpm build`, and manual runs.

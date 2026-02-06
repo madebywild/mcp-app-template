@@ -54,6 +54,7 @@ Local endpoints:
 ## Scripts
 
 - `pnpm dev` - run local Skybridge dev stack
+- `pnpm prepare` - install git hooks via `lefthook`
 - `pnpm check` - TypeScript type-check (`tsc --noEmit`)
 - `pnpm build` - production build via Skybridge
 - `pnpm start` - run built app
@@ -79,3 +80,4 @@ Local endpoints:
 2. Create matching widget entrypoints and UI components in `web/src/widgets/`.
 3. Add or update stories near components (`*.stories.tsx`) and iterate in Storybook first.
 4. Validate with `pnpm check` and `pnpm build`.
+5. Run `pnpm prepare` once per clone so pre-commit checks run automatically.
