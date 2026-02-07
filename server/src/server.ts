@@ -13,6 +13,9 @@ const server = new McpServer(
     _meta: {
       ui: {
         prefersBorder: true,
+        csp: {
+          resourceDomains: ["https://cdn.openai.com"],
+        },
       },
     },
   },
