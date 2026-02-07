@@ -35,3 +35,4 @@ Reference: [MCP Apps: The next chapter for MCP](https://blog.modelcontextprotoco
 - CSP and external domains: `docs/csp-and-domains.md`
 - Storybook workflow: `docs/storybook-development-workflow.md`
 - Apps SDK UI component inventory: `docs/apps-sdk-ui-components.md`
+- MCP Apps vs. ChatGPT Apps primer: `docs/mcp-apps-vs-chatgpt-apps.md`
