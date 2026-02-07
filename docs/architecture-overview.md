@@ -32,5 +32,6 @@ Reference: [MCP Apps: The next chapter for MCP](https://blog.modelcontextprotoco
 
 - Server details: `docs/server-and-mcp-runtime.md`
 - UI and widget details: `docs/widget-and-ui-architecture.md`
+- CSP and external domains: `docs/csp-and-domains.md`
 - Storybook workflow: `docs/storybook-development-workflow.md`
 - Apps SDK UI component inventory: `docs/apps-sdk-ui-components.md`
