@@ -34,3 +34,4 @@ Reference: [MCP Apps: The next chapter for MCP](https://blog.modelcontextprotoco
 - UI and widget details: `docs/widget-and-ui-architecture.md`
 - Storybook workflow: `docs/storybook-development-workflow.md`
 - Apps SDK UI component inventory: `docs/apps-sdk-ui-components.md`
+- MCP Apps vs. ChatGPT Apps primer: `docs/mcp-apps-vs-chatgpt-apps.md`
