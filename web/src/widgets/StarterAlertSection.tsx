@@ -18,20 +18,23 @@ export function StarterAlertSection({
       variant="soft"
       title={
         <>
-          <Badge variant="outline">Starter Template</Badge>
-          {" "}
-          {title}
+          <Badge variant="outline">Starter Template</Badge> {title}
         </>
       }
       description={description}
       actionsPlacement="bottom"
       actions={
         <>
-          <Button color="primary" size="sm" onClick={() => {}}>
+          <Button
+            color="primary"
+            size="sm"
+            onClick={() => {
+              // Placeholder action
+            }}
+          >
             <Plus />
             Add Widget
-          </Button>
-          {" "}
+          </Button>{" "}
           <ButtonLink
             href="https://docs.skybridge.tech"
             target="_blank"

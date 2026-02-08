@@ -12,6 +12,12 @@
     "start.local": "dotenvx run -- skybridge start",
     "preview": "pnpm run build && pnpm run start.local",
     "check": "tsc --noEmit",
+    "lint": "biome lint .",
+    "lint:fix": "biome lint --write .",
+    "format": "biome format .",
+    "format:fix": "biome format --write .",
+    "biome:check": "biome check .",
+    "biome:fix": "biome check --write .",
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build"
   },
@@ -30,6 +36,7 @@
     "zod": "^4.3.6"
   },
   "devDependencies": {
+    "@biomejs/biome": "^2.3.14",
     "@chromatic-com/storybook": "^5.0.0",
     "@dotenvx/dotenvx": "^1.52.0",
     "@skybridge/devtools": "^0.30.0",
