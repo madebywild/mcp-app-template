@@ -5,6 +5,7 @@ A domain-agnostic template for building ChatGPT Apps and MCP Apps with:
 - [Skybridge](https://github.com/alpic-ai/skybridge)
 - [OpenAI Apps SDK UI](https://www.npmjs.com/package/@openai/apps-sdk-ui)
 - React + Vite + Tailwind CSS
+- [Biome](https://biomejs.dev/) for linting and formatting
 - Storybook for isolated component development
 
 Skybridge provides the abstraction layer so app code can focus on widget components and tool behavior instead of low-level MCP plumbing.
@@ -59,6 +60,10 @@ Local endpoints:
 - `pnpm dev` - run local Skybridge dev stack
 - `pnpm prepare` - install git hooks via `lefthook`
 - `pnpm check` - TypeScript type-check (`tsc --noEmit`)
+- `pnpm lint` - check code with Biome linter
+- `pnpm format` - check code formatting with Biome
+- `pnpm biome:check` - run both lint and format checks
+- `pnpm biome:fix` - automatically fix lint and format issues
 - `pnpm build` - production build via Skybridge
 - `pnpm start` - run built app
 - `pnpm start.local` - run built app with `.env` support
@@ -82,5 +87,5 @@ Local endpoints:
 1. Register or update tools/widgets in `server/src/server.ts`.
 2. Create matching widget entrypoints and UI components in `web/src/widgets/`.
 3. Add or update stories near components (`*.stories.tsx`) and iterate in Storybook first.
-4. Validate with `pnpm check` and `pnpm build`.
+4. Validate with `pnpm check`, `pnpm biome:check`, and `pnpm build`.
 5. Run `pnpm prepare` once per clone so pre-commit checks run automatically.

@@ -10,11 +10,18 @@ export function StarterNextStepsSection() {
       </EmptyMessage.Icon>
       <EmptyMessage.Title>What to customize first</EmptyMessage.Title>
       <EmptyMessage.Description>
-        Add your own widget files in <code>web/src/widgets/</code>, then register
-        them in <code>server/src/server.ts</code>.
+        Add your own widget files in <code>web/src/widgets/</code>, then
+        register them in <code>server/src/server.ts</code>.
       </EmptyMessage.Description>
       <EmptyMessage.ActionRow>
-        <Button color="secondary" variant="outline" size="sm" onClick={() => {}}>
+        <Button
+          color="secondary"
+          variant="outline"
+          size="sm"
+          onClick={() => {
+            // Placeholder action
+          }}
+        >
           Review Starter Files
         </Button>
       </EmptyMessage.ActionRow>

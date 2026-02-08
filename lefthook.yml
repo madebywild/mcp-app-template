@@ -2,3 +2,5 @@ pre-commit:
   commands:
     typecheck:
       run: pnpm check
+    biome:
+      run: pnpm biome:check
