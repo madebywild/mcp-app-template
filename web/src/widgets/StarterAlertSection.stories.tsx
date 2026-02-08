@@ -16,7 +16,6 @@ type Story = StoryObj<typeof meta>;
 export const Default: Story = {
   args: {
     title: "MCP App Starter",
-    description:
-      "A neutral foundation for building ChatGPT Apps with Skybridge, Tailwind, and Storybook.",
+    description: "A neutral foundation for building ChatGPT Apps with Skybridge, Tailwind, and Storybook.",
   },
 };

@@ -27,8 +27,7 @@ const server = new McpServer(
     return {
       structuredContent: {
         title: "MCP App Starter",
-        description:
-          "This template is intentionally domain-agnostic. Replace this widget and add your own tools.",
+        description: "This template is intentionally domain-agnostic. Replace this widget and add your own tools.",
       },
       content: [],
       isError: false,

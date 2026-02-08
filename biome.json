@@ -8,13 +8,7 @@
   },
   "files": {
     "ignoreUnknown": false,
-    "includes": [
-      "server/**/*.ts",
-      "web/**/*.ts",
-      "web/**/*.tsx",
-      "web/**/*.js",
-      "web/**/*.jsx"
-    ]
+    "includes": ["server/**/*.ts", "web/**/*.ts", "web/**/*.tsx", "web/**/*.js", "web/**/*.jsx"]
   },
   "formatter": {
     "enabled": true,
@@ -22,7 +16,7 @@
     "indentStyle": "space",
     "indentWidth": 2,
     "lineEnding": "lf",
-    "lineWidth": 80
+    "lineWidth": 120
   },
   "linter": {
     "enabled": true,

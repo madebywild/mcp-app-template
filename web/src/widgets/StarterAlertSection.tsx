@@ -8,10 +8,7 @@ export interface StarterAlertSectionProps {
   description: string;
 }
 
-export function StarterAlertSection({
-  title,
-  description,
-}: StarterAlertSectionProps) {
+export function StarterAlertSection({ title, description }: StarterAlertSectionProps) {
   return (
     <Alert
       color="info"
