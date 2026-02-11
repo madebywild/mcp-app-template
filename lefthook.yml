@@ -1,10 +1,6 @@
 pre-commit:
   commands:
     format:
-      run: pnpm format:fix
-    lint:
-      run: pnpm lint:fix
-    typecheck:
+      run: pnpm biome.fix
+    check:
       run: pnpm check
-    biome:
-      run: pnpm biome:check
