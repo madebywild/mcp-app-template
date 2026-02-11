@@ -23,10 +23,9 @@ Skybridge supports both MCP Apps and ChatGPT Apps. Background on MCP Apps:
 ## Runtime architecture (quick view)
 
 1. `server/src/server.ts` creates an `McpServer` and registers widgets/tools.
-2. `server/src/middleware.ts` binds `/mcp` to a streamable MCP transport.
-3. `server/src/index.ts` boots Express, mounts MCP middleware, and enables devtools/widget dev server in non-production.
-4. `web/src/widgets/starter.tsx` mounts a widget entrypoint with `mountWidget`.
-5. `web/src/helpers.ts` uses `generateHelpers<AppType>()` to type frontend tool output from server definitions.
+2. `server/src/index.ts` calls `server.run()` to start the server with built-in MCP middleware, devtools, and asset serving.
+3. `web/src/widgets/starter.tsx` mounts a widget entrypoint with `mountWidget`.
+4. `web/src/helpers.ts` uses `generateHelpers<AppType>()` to type frontend tool output from server definitions.
 
 For deeper docs, see `/docs`.
 
@@ -73,14 +72,13 @@ Local endpoints:
 
 ## Repository map
 
-- `server/src/index.ts` - Express bootstrap, MCP middleware, dev/prod runtime behavior
-- `server/src/middleware.ts` - `/mcp` transport adapter and request method handling
-- `server/src/server.ts` - starter widget registration and tool handler output
-- `web/src/helpers.ts` - typed helper generation from server `AppType`
-- `web/src/widget.tsx` - root style import wrapper
-- `web/src/widgets/` - widget entrypoints, UI components, and stories
+- `server/src/index.ts` - Entry point that calls `server.run()` to start the server
+- `server/src/server.ts` - Starter widget registration and tool handler output
+- `web/src/helpers.ts` - Typed helper generation from server `AppType`
+- `web/src/widget.tsx` - Root style import wrapper
+- `web/src/widgets/` - Widget entrypoints, UI components, and stories
 - `.storybook/` - Storybook config (Tailwind + alias + static assets)
-- `docs/` - architecture and development documentation
+- `docs/` - Architecture and development documentation
 
 ## Customize flow
 

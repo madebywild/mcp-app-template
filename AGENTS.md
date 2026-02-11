@@ -12,9 +12,8 @@
 
 - Root scripts/configs: `package.json`, `pnpm-lock.yaml`, `tsconfig.json`, `tsconfig.server.json`, `nodemon.json`, `alpic.json`, `.nvmrc`.
 - Server: `server/src/`
-  - `index.ts` Express bootstrap, MCP middleware mount, devtools/widgets in non-prod, static assets in prod.
+  - `index.ts` Entry point that calls `server.run()` to start server with built-in MCP, devtools, and asset serving.
   - `server.ts` `McpServer` setup with starter widget registration.
-  - `middleware.ts` MCP streamable HTTP transport binding for `/mcp`.
 - Web: `web/src/`
   - `widgets/starter.tsx` starter widget entrypoint.
   - `widgets/StarterAlertSection.tsx` starter alert UI.
