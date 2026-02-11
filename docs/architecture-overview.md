@@ -7,7 +7,7 @@ Reference: [MCP Apps: The next chapter for MCP](https://blog.modelcontextprotoco
 
 ## Core architectural pieces
 
-- Server runtime: Express app that exposes MCP over HTTP and hosts dev/prod assets.
+- Server runtime: Skybridge's built-in Express server (via `server.run()`) that exposes MCP over HTTP and hosts dev/prod assets.
 - MCP abstraction: Skybridge `McpServer` registration model for widgets/tools and typed output contracts.
 - Widget frontend: React widget entrypoints mounted with `skybridge/web`.
 - Shared typing bridge: frontend helpers generated from server `AppType` definitions.
@@ -16,7 +16,7 @@ Reference: [MCP Apps: The next chapter for MCP](https://blog.modelcontextprotoco
 ## End-to-end flow
 
 1. A tool/widget is registered in `server/src/server.ts` with Skybridge `registerWidget`.
-2. Express in `server/src/index.ts` mounts `mcp(server)` middleware from `server/src/middleware.ts`.
+2. `server/src/index.ts` calls `server.run()` which automatically sets up Express with MCP middleware at `/mcp`.
 3. Client MCP requests hit `/mcp`, and are handled through streamable HTTP transport.
 4. Tool result `structuredContent` is returned from server handler.
 5. Widget entrypoint in `web/src/widgets/starter.tsx` reads typed output via `useToolInfo`.
@@ -24,9 +24,11 @@ Reference: [MCP Apps: The next chapter for MCP](https://blog.modelcontextprotoco
 
 ## Why Skybridge matters here
 
-- Reduces boilerplate around MCP setup and widget mounting.
+- Reduces boilerplate around MCP setup, Express configuration, and widget mounting.
+- Provides `server.run()` for zero-config server startup with built-in MCP middleware, devtools, and asset serving.
 - Keeps server and widget contracts typed with minimal manual glue code.
 - Provides devtool/debug support during non-production runs.
+- Allows adding custom Express middleware/routes via `server.use()` when needed.
 
 ## Where to go next
 
