@@ -87,3 +87,13 @@ Local endpoints:
 3. Add or update stories near components (`*.stories.tsx`) and iterate in Storybook first.
 4. Validate with `pnpm check`, `pnpm biome:check`, and `pnpm build`.
 5. Run `pnpm prepare` once per clone so pre-commit checks run automatically.
+
+## Project and release profile
+
+Public Skybridge starter for building ChatGPT Apps and MCP Apps.
+
+- **Default branch** `main`.
+- **Staging and previews** Run the documented local development workflow. A dedicated hosted staging service is undocumented.
+- **Production and distribution** The template is distributed through this GitHub repository. Hosting and promotion are chosen by each downstream app.
+- **Release checks and recovery** Follow the README’s setup instructions to check the example tools and widgets.
+- **Open release questions** Downstream deployment details are app-specific.
