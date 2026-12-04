@@ -97,3 +97,5 @@ Public Skybridge starter for building ChatGPT Apps and MCP Apps.
 - **Production and distribution** The template is distributed through this GitHub repository. Hosting and promotion are chosen by each downstream app.
 - **Release checks and recovery** Follow the README’s setup instructions to check the example tools and widgets.
 - **Open release questions** Downstream deployment details are app-specific.
+- **Engineering ownership** Engineering maintainer and backup are undocumented in this repository.
+- **Local and CI checks** Declared local checks include `pnpm run check`, `pnpm run build`. A checked-in validation workflow is undocumented.
